@@ -1,6 +1,6 @@
 There's a nice document [here](https://github.com/thoughtbot/guides/tree/master/code-review) giving general considerations for code reviews. 
 
-Below is a list of the things that you want to be looking at in your review, so you should be making sure that you find that Deborah's proposed changes acceptable for each criteria:
+Below is a list of the things that you want to be looking at in your review, so you should be making sure that the proposed changes are acceptable for each criteria:
 
 ## High level
 Questions to think about:
